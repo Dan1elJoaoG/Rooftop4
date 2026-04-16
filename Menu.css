@@ -1,0 +1,352 @@
+.cabecario{
+    display: inline-block;
+    padding: 0 32px;
+
+}
+header>ul {
+    text-align: center;
+    padding: 0px;
+}
+header{
+    padding: 10px 0px;
+    position: sticky;
+    top: 0%;
+    z-index: 9999;
+    background-color: #ffffff;
+}
+.imagem img{
+    width: 66.81px;
+    height: 79.38px;
+}
+.imagem {
+    width: 20%;
+    vertical-align: middle;
+}
+body {
+    font-family: "Roboto", sans-serif;
+    height: 353vh;
+    margin: 0%;
+}
+.ahref{
+    color: #000;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+.ahref:hover{
+    color: #ad9966
+}
+
+.imgCentro{
+    height: 400px;
+    width: 1304;
+    background-image: url(banner-bg.png);
+    background-repeat: no-repeat;
+    position: relative;
+    background-position: center top;
+    background-size: contain;
+}
+.Palcentro{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+
+    hr {
+        margin: 16px 0px;
+    }
+
+    p {
+        font-family: "Playfair Display", serif;
+        font-size: 72px;
+        letter-spacing: 10px;
+        font-weight: 500px;
+        margin: 5px;
+    }
+}
+.textoBaixo{
+    font-family: "Roboto", sans-serif;
+    font-size: 18px;
+    padding: 8px 0px 0px;
+    
+}
+.textoGrandao{
+    height: 1175.5px;
+    width: 1140px;
+    position: relative;
+    left: 19.1%
+}
+
+.menu{
+    position: absolute;
+    width: 635px;
+    height: 935.5px;
+    right: 0;
+    background-color: #faf5f0;
+    padding: 120px 0px;
+}
+.titulo_menu{
+    font-family: "Playfair Display", serif;
+    font-size: 21px;
+    padding-bottom: 20px;
+    font-style: italic;
+    text-transform: uppercase;
+    margin-bottom: 50px;
+    text-align: center;
+}
+.menu_comida{
+    margin-bottom: 80px;
+    width: 635px;
+    height: 258.5px;
+}
+.lista_comida{
+    list-style: none;
+    text-align: center;
+    font-size: 15px;
+}
+.comida{
+    color: #777777;
+}
+.textoLado{
+    width: 475px;
+    height: 516px;
+    padding: 0px 15px;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.tituloLado{
+    margin-bottom: 20px;
+    font-size: 48px;
+    letter-spacing: 7.2px;
+    text-transform: uppercase;
+    font-family: "Playfair Display", serif;
+    font-weight: 300;
+}
+.textoLadoPequeno{
+    color: #777777;
+    margin: 0px 0px 50px;
+}
+.botao{
+    line-height: 48px;
+    padding: 0 30px;
+    border-radius: 0px;
+    background: #ad9966;
+    border: 1px solid #ad9966;
+    color: #fff;
+    display: inline-block;
+    font-weight: normal;
+    position: relative;
+    letter-spacing: 2px;
+    -webkit-transition: all 0.4s ease 0s;
+    -moz-transition: all 0.4s ease 0s;
+    -o-transition: all 0.4s ease 0s;
+    transition: all 0.4s ease 0s;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.botao:hover {
+    background: transparent;
+    color: #ad9966;
+}
+
+.chef{
+    width: 1606px;
+    height: 658.38px;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.imagemChef{
+    width: 539.98px;
+    height: 778.38px;
+    position: absolute;
+    left: 15%;
+    bottom: 3.3%;
+}
+.tituloChef{
+    margin-bottom: 20px;
+    font-size: 48px;
+    line-height: 1.5;
+    letter-spacing: 7.2px;
+    text-transform: uppercase;
+    font-family: "Playfair Display", serif;
+    font-weight: 300;
+}
+.textoPequenoChef{
+    margin-bottom: 50px;
+    line-height: 30px;
+    color: #777777;
+}
+.assinatura{
+    width: 181px;
+    height: 70px;
+}
+.textoChef{
+    position: absolute;
+    right: 13.5%;
+}
+
+.File{
+    width: 1140px;
+    height: 450px;
+    position: relative;
+    left: 50%;
+    top: 1.5%;
+    transform: translate(-50%, -1.5%);
+    background-image: url(callaction-bg.jpg);
+    margin-top: 30px;
+}
+.divFile{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 513px;
+    height: 163px;
+    background-color: rgba(255, 255, 255, 0.9);
+    text-align: center;
+}
+.tituloFile{
+    font-size: 21px;
+    text-transform: uppercase;
+    font-style: italic;
+    position: relative;
+    margin-bottom: 40px;
+    font-family: "Playfair Display", serif;
+    margin-bottom: 0%;
+    margin-top: 35px;
+}
+.linhaFile{
+    width: 120px;
+    height: 1px;
+}
+.textoFile{
+
+    margin-top: 21px;
+    margin-bottom: 0%;
+    color: #777777;
+}
+
+.rodape{
+    width: 100%;
+    height: 505px;
+    background-color: #04091e;
+    position: relative;
+    color: white;
+    top:5%;
+}
+.tituloTop{
+    color: #fff;
+    font-size: 18px;
+    margin-bottom: 25px;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-family: "Playfair Display", serif;
+    font-weight: 400;
+}
+.listaTop{
+    list-style: none;
+}
+.divTop{
+    position: absolute;
+    top: 40%;
+    left: 40%;
+    transform: translate(-40%, -40%);
+    display: flex;
+}
+.Top{
+    text-decoration: none;
+    color: #777777;
+    margin-bottom: 10px;
+}
+.Top:hover{
+        color: #ad9966
+}
+.Copyright{
+    position: absolute;
+    top: 78%;
+    left: 38%;
+    transform: translate(-38%, -78%);
+    display: flex;
+}
+.textoCopyright{
+        color: #777777;
+}
+.Copyright{ 
+svg{
+    width: 25px;
+    height: 25px;
+    position: absolute;
+    top:50%;
+    left:107%;
+    transform: translate(-107%, -50%);
+}
+}
+.textofinal{
+    color: #777777;
+    text-decoration: none;
+    position: absolute;
+    top: 0%;
+    left: 138%;
+    transform: translate(-138%, -0%);
+    width: 100px;
+}
+.aFinal{
+    text-decoration: none;
+    color: #ad9966;
+}
+.EnterEmail{
+    width: 262px;
+    height: 36px;
+    padding: 0px 20px;
+    background-color: #04091e;
+    color: #777777;
+    border-color: #777777;
+}
+.divEnterEmail{
+    width: 350px;
+    height: 40px;
+    position: absolute;
+    left: 100%;
+    transform: translateX(-100%);
+}
+.listaEforms{
+    width: 380px;
+    height: 194px;
+    position: absolute;
+    right: -40%;
+    transform: translateX(40%);
+}
+.botaoFormsFinal{
+    width: 40px;
+    height: 40px;
+    position: absolute;
+    right: 1.1%;
+    top: 0.1%;
+    background-color: #ad9966;
+    border-color: #ad9966;
+}
+.AppLogos1{
+    width: 570px;
+    height: 31px;
+    padding: 0px 15px;
+    position: absolute;
+    top:77%;
+    right: 0%;
+    transform: translate(-0%, -77%);
+
+
+    svg{
+        width: 30px;
+        height: 30px;
+        background-color: rgba(255, 255, 255, 0.1);
+        line-height: 22px;
+    }
+}

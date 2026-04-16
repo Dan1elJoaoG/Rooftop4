@@ -1,0 +1,859 @@
+.cabecario{
+    display: inline-block;
+    padding: 0 32px;
+}
+header>ul {
+    text-align: center;
+    padding: 0px;
+}
+header{
+    padding: 10px 0px;
+    position: sticky;
+    top: 0%;
+    z-index: 9999;
+    background-color: #ffffff;
+
+}
+.imagem img{
+    width: 66.81px;
+    height: 79.38px;
+}
+.imagem {
+    width: 20%;
+    vertical-align: middle;
+}
+body {
+    font-family: "Roboto", sans-serif;
+    height: 729vh;
+    margin: 0%;
+}
+.ahref{
+    color: #000;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+.ahref:hover{
+    color: #ad9966
+}
+.imgCentro{
+    height: 78vh;
+    background-image: url(header-bg.png);
+    background-repeat: no-repeat;
+    position: relative;
+    background-position: center top;
+    background-size: contain;
+}
+.Palcentro{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+
+    hr {
+        margin: 16px 0px;
+    }
+
+    p {
+        font-family: "Playfair Display", serif;
+        font-size: 72px;
+        letter-spacing: 10px;
+        font-weight: 500px;
+        margin: 5px;
+    }
+}
+.textoBaixo{
+    font-family: "Roboto", sans-serif;
+    font-size: 18px;
+    padding: 8px 0px 0px;
+    
+}
+.SetaEsquerda{
+    background-image: url(view-menu-bg.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    left: 0;
+    position: fixed;
+    top: 52.5%;
+    transform: translateY(-52.5);
+    width: 92px;
+    height: 180px;
+}
+.textoEsquerda{
+    font-size: 13px;
+    position: fixed;
+    top: 61%;
+    transform: translateY(-61%);
+    left: 0.5%;
+    text-transform: uppercase;
+    font-size: 13px;
+    transition: all 0.4s ease 0s;
+    transform: rotate(90deg);
+    display: inline-block;
+    text-decoration: none;
+    color: black;
+}
+.textoEsquerda:hover{
+    transform: rotate(0deg);
+    color: #ad9966
+}
+.SetaDireita{
+    background-image: url(book-table-bg.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 92px;
+    height: 180px;
+    position: fixed;
+    right: 0;
+    top: 52.5%;
+
+}
+.textoDireita{
+    font-size: 13px;
+    position: fixed;
+    top: 61%;
+    transform: translateY(-61%);
+    right: 0%;
+    text-transform: uppercase;
+    font-size: 13px;
+    transition: all 0.4s ease 0s;
+    transform: rotate(270deg);
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+}
+.textoDireita:hover{
+    transform: rotate(360deg);
+    color: black
+}
+
+
+.textoGrandao{
+    height: 1175.5px;
+    width: 1140px;
+    position: relative;
+    left: 19.1%
+}
+
+.menu{
+    position: absolute;
+    width: 635px;
+    height: 935.5px;
+    right: 0;
+    background-color: #faf5f0;
+    padding: 120px 0px;
+}
+.titulo_menu{
+    font-family: "Playfair Display", serif;
+    font-size: 21px;
+    padding-bottom: 20px;
+    font-style: italic;
+    text-transform: uppercase;
+    margin-bottom: 50px;
+    text-align: center;
+}
+.menu_comida{
+    margin-bottom: 80px;
+    width: 635px;
+    height: 258.5px;
+}
+.lista_comida{
+    list-style: none;
+    text-align: center;
+    font-size: 15px;
+}
+.comida{
+    color: #777777;
+}
+.textoLado{
+    width: 475px;
+    height: 516px;
+    padding: 0px 15px;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.tituloLado{
+    margin-bottom: 20px;
+    font-size: 48px;
+    letter-spacing: 7.2px;
+    text-transform: uppercase;
+    font-family: "Playfair Display", serif;
+    font-weight: 300;
+}
+.textoLadoPequeno{
+    color: #777777;
+    margin: 0px 0px 50px;
+}
+.botao{
+    line-height: 48px;
+    padding: 0 30px;
+    border-radius: 0px;
+    background: #ad9966;
+    border: 1px solid #ad9966;
+    color: #fff;
+    display: inline-block;
+    font-weight: normal;
+    position: relative;
+    letter-spacing: 2px;
+    -webkit-transition: all 0.4s ease 0s;
+    -moz-transition: all 0.4s ease 0s;
+    -o-transition: all 0.4s ease 0s;
+    transition: all 0.4s ease 0s;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.botao:hover {
+    background: transparent;
+    color: #ad9966;
+}
+
+.galeria{
+    width: 1342px;
+    height: 1189.06px;
+    padding: 240px 0 90px;
+    margin: 0 auto;
+    position: relative;
+}
+.sushi{
+    width: 540px;
+    height: 778.38px;
+    position: absolute;
+    bottom: 57%;
+    left: 9%;
+    z-index: 5;
+    overflow: hidden;
+}
+.sushi img{
+    width: 100%;
+    height: 100%;
+    -webkit-transition: -webkit-transform .5s ease;
+    transition: transform .5s ease;
+}
+.sushi:hover img{
+    -webkit-transform: scale(1.1);
+    transform: scale(1.1);
+    background-color: #000;
+    filter: brightness(50%);
+}
+
+.massa{
+    width: 445px;
+    height: 545.28px;
+    position: absolute;
+    bottom: 48%;
+    left: 52%;
+    overflow: hidden;
+}
+.massa img{
+    width: 100%;
+    height: 100%;
+    -webkit-transition: -webkit-transform .5s ease;
+    transition: transform .5s ease;
+}
+.massa:hover img{
+    -webkit-transform: scale(1.1);
+    transform: scale(1.1);
+    background-color: #000;
+    filter: brightness(50%);
+}
+
+.biscoito{
+    width: 445px;
+    height: 545.28px;
+    position: absolute;
+    bottom: 19%;
+    left: 16.2%;
+    overflow: hidden;
+}
+.biscoito img{
+    width: 100%;
+    height: 100%;
+    -webkit-transition: -webkit-transform .5s ease;
+    transition: transform .5s ease;
+}
+.biscoito:hover img{
+    -webkit-transform: scale(1.1);
+    transform: scale(1.1);
+    background-color: #000;
+    filter: brightness(50%);
+}
+
+.salmao{
+    width: 540px;
+    height: 583.78px;
+    position: absolute;
+    bottom: 8%;
+    left: 52%;
+    overflow: hidden;
+}
+.salmao img{
+    width: 100%;
+    height: 100%;
+    -webkit-transition: -webkit-transform .5s ease;
+    transition: transform .5s ease;
+}
+.salmao:hover img{
+    -webkit-transform: scale(1.1);
+    transform: scale(1.1);
+    background-color: #000;
+    filter: brightness(50%);
+}
+ #mais{
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top:50%;
+    left: 50%;
+    transform: translate(-50%, -600%) rotate(90deg);
+    background-color: transparent;
+    opacity: 0;
+    transition: 0.5s ease;
+    filter: brightness(100%);
+}
+.sushi:hover #mais{
+    opacity: 1;
+    transform: translate(-50%, -50%);
+}
+#mais2{
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top:50%;
+    left: 50%;
+    transform: translate(-50%, -600%) rotate(90deg);
+    background-color: transparent;
+    opacity: 0;
+    transition: 0.5s ease;
+    filter: brightness(100%);
+}
+.massa:hover #mais2{
+    opacity: 1;
+    transform: translate(-50%, -50%);
+}
+
+#mais3{
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top:50%;
+    left: 50%;
+    transform: translate(-50%, -600%) rotate(90deg);
+    background-color: transparent;
+    opacity: 0;
+    transition: 0.5s ease;
+    filter: brightness(100%);
+}
+.biscoito:hover #mais3{
+    opacity: 1;
+    transform: translate(-50%, -50%);
+}
+
+#mais4{
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top:50%;
+    left: 50%;
+    transform: translate(-50%, -600%) rotate(90deg);
+    background-color: transparent;
+    opacity: 0;
+    transition: 0.5s ease;
+    filter: brightness(100%);
+}
+.salmao:hover #mais4{
+    opacity: 1;
+    transform: translate(-50%, -50%);
+}
+
+.divForms{
+    width: 1140px;
+    height: 938px;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.forms{
+    width: 635px;
+    height: 938px;
+    position: absolute;
+    left: 0%;
+    background-color: #faf5f0;
+}
+.textoForms{
+    width: 380px;
+    height: 712px;
+    background-color: #fff;
+    position: absolute;
+    right: 0%;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.grandeForms{
+    margin-bottom: 20px;
+    font-size: 48px;
+    line-height: 1.5;
+    letter-spacing: 7.2px;
+    text-transform: uppercase;
+    font-family: "Playfair Display", serif;
+    font-weight: 300;
+}
+.pequenoForms{
+    color: #777777;
+    margin: 0px 0px 50px;
+}
+
+.chef{
+    width: 1606px;
+    height: 658.38px;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.imagemChef{
+    width: 539.98px;
+    height: 778.38px;
+    position: absolute;
+    left: 51.5%;
+    bottom: 3.3%;
+}
+.tituloChef{
+    margin-bottom: 20px;
+    font-size: 48px;
+    line-height: 1.5;
+    letter-spacing: 7.2px;
+    text-transform: uppercase;
+    font-family: "Playfair Display", serif;
+    font-weight: 300;
+}
+.textoPequenoChef{
+    margin-bottom: 50px;
+    line-height: 30px;
+    color: #777777;
+}
+.assinatura{
+    width: 181px;
+    height: 70px;
+}
+.textoChef{
+    position: absolute;
+    left: 14.7%;
+}
+.File{
+    width: 1140px;
+    height: 450px;
+    position: relative;
+    left: 50%;
+    top: 1.5%;
+    transform: translate(-50%, -1.5%);
+    background-image: url(callaction-bg.jpg);
+}
+.divFile{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 513px;
+    height: 163px;
+    background-color: rgba(255, 255, 255, 0.9);
+    text-align: center;
+}
+.tituloFile{
+    font-size: 21px;
+    text-transform: uppercase;
+    font-style: italic;
+    position: relative;
+    margin-bottom: 40px;
+    font-family: "Playfair Display", serif;
+    margin-bottom: 0%;
+    margin-top: 35px;
+}
+.linhaFile{
+    width: 120px;
+    height: 1px;
+}
+.textoFile{
+
+    margin-top: 21px;
+    margin-bottom: 0%;
+    color: #777777;
+}
+
+.telefone{
+    width: 1321px;
+    height: 700px;
+    position: relative;
+    top: 3%;
+    left: 42%;
+    transform: translate(-42%, -3%);
+
+}
+.listaTelefone{
+    width: 475px;
+    height: 581px;
+    position: absolute;
+    right: 0%;
+    top: 50%;
+    transform: translate(-0%, -50%);
+}
+.tituloTelefone{
+    margin-bottom: 20px;
+    font-size: 48px;
+    line-height: 1.5;
+    letter-spacing: 7.2px;
+    text-transform: uppercase;
+    font-family: "Playfair Display", serif;
+    margin-top: 35px;
+    font-weight: 300;
+}
+.rua{
+    color: #777777;
+    margin-bottom: 5px;
+}
+.divRua{
+    margin-bottom: 40px;
+    width: 445px;
+    height: 60px;
+}
+.textoTelefone{
+    margin-bottom: 5px;
+    color: #777777;
+}
+.divTelefone{
+    margin-bottom: 40px;
+    width: 445px;
+    height: 100px;
+}
+.divEmail{
+    margin-bottom: 40px;
+    width: 445px;
+    height: 65px;
+}
+.Email{
+    margin-bottom: 5px;
+    color: #777777;
+}
+.divCinza{
+    width: 545px;
+    height: 650px;
+    position: absolute;
+    left: 22%;
+    top: 50%;
+    transform: translate(-22%, -50%);
+    background-color: #777777;
+}
+.rodape{
+    width: 100%;
+    height: 505px;
+    background-color: #04091e;
+    position: relative;
+    top: 3.5%;
+    transform: translateY(-3.5%);
+    color: white;
+}
+.tituloTop{
+    color: #fff;
+    font-size: 18px;
+    margin-bottom: 25px;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-family: "Playfair Display", serif;
+    font-weight: 400;
+}
+.listaTop{
+    list-style: none;
+}
+.divTop{
+    position: absolute;
+    top: 40%;
+    left: 40%;
+    transform: translate(-40%, -40%);
+    display: flex;
+}
+.Top{
+    text-decoration: none;
+    color: #777777;
+    margin-bottom: 10px;
+}
+.Top:hover{
+        color: #ad9966
+}
+.Copyright{
+    position: absolute;
+    top: 78%;
+    left: 38%;
+    transform: translate(-38%, -78%);
+    display: flex;
+}
+.textoCopyright{
+        color: #777777;
+}
+
+.FormsForms{
+    width: 565px;
+    height: 525px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.nome{
+    border-radius: 0;
+    background-color: #ffffff;
+    border: 0;
+    color: #777777;
+    font-size: 14px;
+    width: 511px;
+    height: 22px;
+    padding: 8px 12px;
+}
+.divNome{
+    width: 565px;
+    height: 38px;
+    margin: 0px 0px 20px;
+    padding: 0 15px;
+}
+.data{
+    border-radius: 0;
+    background-color: #ffffff;
+    border: 0;
+    color: #777777;
+    font-size: 14px;
+    padding: 8px 12px;
+    width: 228px;
+    height: 22px;
+}
+.divData{
+    width: 250px;
+    height: 38px;
+    margin: 0px 0px 20px;
+    padding: 0px 15px;
+    position: absolute;
+    top: 12%;
+    right: 0%;
+    transform: translate(-0%,-12%);
+}
+.Meal{
+    border-radius: 0;
+    background-color: #ffffff;
+    border: 0;
+    color: #777777;
+    font-size: 14px;
+    padding: 8px 12px;
+    width: 252px;
+    height: 38px;
+}
+.divMeal{
+    width: 282.5px;
+    height: 38px;
+    margin: 0px 0px 20px;
+    padding: 0px 15px;
+    display: inline-block;
+}
+.Number{
+    border-radius: 0;
+    background-color: #ffffff;
+    border-color: white;
+    color: #777777;
+    font-size: 14px;
+    padding: 8px 12px;
+    width: 252px;
+    height: 38px;
+}
+.divNumber{
+    width: 282.5px;
+    height: 38px;
+    margin: 0px 0px 20px;
+    padding: 0px 15px;
+}
+.Budget{
+    border-radius: 0;
+    background-color: #ffffff;
+    border: 0;
+    color: #777777;
+    font-size: 14px;
+    padding: 8px 12px;
+    width: 228px;
+    height: 22px;
+}
+.divBudget{
+    width: 250.5px;
+    height: 38px;
+    margin: 0px 0px 20px;
+    padding: 0px 15px;
+    position: absolute;
+    top: 24%;
+    right: 0%;
+    transform: translate(-0%, -24%);
+}
+.contato{
+    border-radius: 0;
+    background-color: #ffffff;
+    border: 0;
+    color: #777777;
+    font-size: 14px;
+    width: 511px;
+    height: 22px;
+    padding: 8px 12px;
+}
+.divContato{
+    width: 565px;
+    height: 38px;
+    margin: 0px 0px 20px;
+    padding: 0 15px;
+}
+.Address{
+    border-radius: 0;
+    background-color: #ffffff;
+    border: 0;
+    color: #777777;
+    font-size: 14px;
+    width: 511px;
+    height: 22px;
+    padding: 8px 12px;
+}
+.divAddress{
+    width: 565px;
+    height: 38px;
+    margin: 0px 0px 20px;
+    padding: 0 15px;
+}
+.Phone{
+    border-radius: 0;
+    background-color: #ffffff;
+    border: 0;
+    color: #777777;
+    font-size: 14px;
+    width: 511px;
+    height: 22px;
+    padding: 8px 12px;
+}
+.divPhone{
+    width: 565px;
+    height: 38px;
+    margin: 0px 0px 20px;
+    padding: 0 15px;
+}
+.Menssage{
+    border-radius: 0;
+    background-color: #ffffff;
+    border: none;
+    color: #777777;
+    font-size: 14px;
+    width: 511px;
+    height: 22px;
+    padding: 8px 12px;
+}
+.divMenssage{
+    width: 565px;
+    height: 38px;
+    margin: 0px 0px 20px;
+    padding: 0 15px;
+}
+.botaoForms{
+    width: 191px;
+    height: 50px;
+    margin: 30px 0px 0px;
+    padding: 0px 30px;
+    border-color: #000;
+    background-color: #000;
+    color: white;
+    font-size: 15px;
+    font-family: "Roboto", sans-serif;
+    position: absolute;
+    right: 3%;
+}
+.botaoForms:hover{
+    border-color: #ad9966;
+    color: #ad9966;
+    background-color: white;
+}
+.divBotaoForms{
+    position: absolute;
+    left: 100%;
+    transform: translateX(-100%);
+    width: 565px;
+    height: 80px;
+    padding: 0px 15px;
+}
+.Copyright{ 
+svg{
+    width: 25px;
+    height: 25px;
+    position: absolute;
+    top:50%;
+    left:107%;
+    transform: translate(-107%, -50%);
+}
+}
+.textofinal{
+    color: #777777;
+    text-decoration: none;
+    position: absolute;
+    top: 0%;
+    left: 138%;
+    transform: translate(-138%, -0%);
+    width: 100px;
+}
+.aFinal{
+    text-decoration: none;
+    color: #ad9966;
+}
+.EnterEmail{
+    width: 262px;
+    height: 36px;
+    padding: 0px 20px;
+    background-color: #04091e;
+    color: #777777;
+    border-color: #777777;
+}
+.divEnterEmail{
+    width: 350px;
+    height: 40px;
+    position: absolute;
+    left: 100%;
+    transform: translateX(-100%);
+}
+.listaEforms{
+    width: 380px;
+    height: 194px;
+    position: absolute;
+    right: -40%;
+    transform: translateX(40%);
+}
+.botaoFormsFinal{
+    width: 40px;
+    height: 40px;
+    position: absolute;
+    right: 1.1%;
+    top: 0.1%;
+    background-color: #ad9966;
+    border-color: #ad9966;
+}
+.AppLogos{
+    width: 570px;
+    height: 31px;
+    padding: 0px 15px;
+    position: absolute;
+    top:77%;
+    right: 0%;
+    transform: translate(-0%, -77%);
+
+
+    svg{
+        width: 30px;
+        height: 30px;
+        background-color: rgba(255, 255, 255, 0.1);
+        line-height: 22px;
+    }
+}
+.maps{
+    width: 100%;
+    height: 100%;
+}

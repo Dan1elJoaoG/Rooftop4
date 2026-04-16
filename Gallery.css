@@ -1,0 +1,353 @@
+.cabecario{
+    display: inline-block;
+    padding: 0 32px;
+
+}
+header>ul {
+    text-align: center;
+    padding: 0px;
+}
+header{
+    padding: 10px 0px;
+    position: sticky;
+    top: 0%;
+    z-index: 9999;
+    background-color: #ffffff;
+}
+.imagem img{
+    width: 66.81px;
+    height: 79.38px;
+}
+.imagem {
+    width: 20%;
+    vertical-align: middle;
+}
+body {
+    font-family: "Roboto", sans-serif;
+    height: 290vh;
+    margin: 0%;
+}
+.ahref{
+    color: #000;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+.ahref:hover{
+    color: #ad9966
+}
+
+.imgCentro{
+    height: 400px;
+    width: 1304;
+    background-image: url(banner-bg.png);
+    background-repeat: no-repeat;
+    position: relative;
+    background-position: center top;
+    background-size: contain;
+}
+.Palcentro{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+
+    hr {
+        margin: 16px 0px;
+    }
+
+    p {
+        font-family: "Playfair Display", serif;
+        font-size: 48px;
+        letter-spacing: 10px;
+        font-weight: 500px;
+        margin: 5px;
+    }
+}
+.textoBaixo{
+    font-family: "Roboto", sans-serif;
+    font-size: 18px;
+    padding: 8px 0px 0px;
+    
+}
+
+.galeria{
+    width: 1342px;
+    height: 1189.06px;
+    padding: 240px 0 90px;
+    margin: 0 auto;
+    position: relative;
+    top: 7%;
+}
+.sushi{
+    width: 540px;
+    height: 778.38px;
+    position: absolute;
+    bottom: 57%;
+    left: 9%;
+    z-index: 5;
+    overflow: hidden;
+}
+.sushi img{
+    width: 100%;
+    height: 100%;
+    -webkit-transition: -webkit-transform .5s ease;
+    transition: transform .5s ease;
+}
+.sushi:hover img{
+    -webkit-transform: scale(1.1);
+    transform: scale(1.1);
+    background-color: #000;
+    filter: brightness(50%);
+}
+
+.massa{
+    width: 445px;
+    height: 545.28px;
+    position: absolute;
+    bottom: 48%;
+    left: 52%;
+    overflow: hidden;
+}
+.massa img{
+    width: 100%;
+    height: 100%;
+    -webkit-transition: -webkit-transform .5s ease;
+    transition: transform .5s ease;
+}
+.massa:hover img{
+    -webkit-transform: scale(1.1);
+    transform: scale(1.1);
+    background-color: #000;
+    filter: brightness(50%);
+}
+
+.biscoito{
+    width: 445px;
+    height: 545.28px;
+    position: absolute;
+    bottom: 19%;
+    left: 16.2%;
+    overflow: hidden;
+}
+.biscoito img{
+    width: 100%;
+    height: 100%;
+    -webkit-transition: -webkit-transform .5s ease;
+    transition: transform .5s ease;
+}
+.biscoito:hover img{
+    -webkit-transform: scale(1.1);
+    transform: scale(1.1);
+    background-color: #000;
+    filter: brightness(50%);
+}
+
+.salmao{
+    width: 540px;
+    height: 583.78px;
+    position: absolute;
+    bottom: 8%;
+    left: 52%;
+    overflow: hidden;
+}
+.salmao img{
+    width: 100%;
+    height: 100%;
+    -webkit-transition: -webkit-transform .5s ease;
+    transition: transform .5s ease;
+}
+.salmao:hover img{
+    -webkit-transform: scale(1.1);
+    transform: scale(1.1);
+    background-color: #000;
+    filter: brightness(50%);
+}
+ #mais{
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top:50%;
+    left: 50%;
+    transform: translate(-50%, -600%) rotate(90deg);
+    background-color: transparent;
+    opacity: 0;
+    transition: 0.5s ease;
+    filter: brightness(100%);
+}
+.sushi:hover #mais{
+    opacity: 1;
+    transform: translate(-50%, -50%);
+}
+#mais2{
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top:50%;
+    left: 50%;
+    transform: translate(-50%, -600%) rotate(90deg);
+    background-color: transparent;
+    opacity: 0;
+    transition: 0.5s ease;
+    filter: brightness(100%);
+}
+.massa:hover #mais2{
+    opacity: 1;
+    transform: translate(-50%, -50%);
+}
+
+#mais3{
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top:50%;
+    left: 50%;
+    transform: translate(-50%, -600%) rotate(90deg);
+    background-color: transparent;
+    opacity: 0;
+    transition: 0.5s ease;
+    filter: brightness(100%);
+}
+.biscoito:hover #mais3{
+    opacity: 1;
+    transform: translate(-50%, -50%);
+}
+
+#mais4{
+    width: 50px;
+    height: 50px;
+    position: absolute;
+    top:50%;
+    left: 50%;
+    transform: translate(-50%, -600%) rotate(90deg);
+    background-color: transparent;
+    opacity: 0;
+    transition: 0.5s ease;
+    filter: brightness(100%);
+}
+.salmao:hover #mais4{
+    opacity: 1;
+    transform: translate(-50%, -50%);
+}
+
+.rodape{
+    width: 100%;
+    height: 505px;
+    background-color: #04091e;
+    position: relative;
+    color: white;
+    top:8%;
+}
+.tituloTop{
+    color: #fff;
+    font-size: 18px;
+    margin-bottom: 25px;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-family: "Playfair Display", serif;
+    font-weight: 400;
+}
+.listaTop{
+    list-style: none;
+}
+.divTop{
+    position: absolute;
+    top: 40%;
+    left: 40%;
+    transform: translate(-40%, -40%);
+    display: flex;
+}
+.Top{
+    text-decoration: none;
+    color: #777777;
+    margin-bottom: 10px;
+}
+.Top:hover{
+        color: #ad9966
+}
+.Copyright{
+    position: absolute;
+    top: 78%;
+    left: 38%;
+    transform: translate(-38%, -78%);
+    display: flex;
+}
+.textoCopyright{
+        color: #777777;
+}
+.Copyright{ 
+svg{
+    width: 25px;
+    height: 25px;
+    position: absolute;
+    top:50%;
+    left:107%;
+    transform: translate(-107%, -50%);
+}
+}
+.textofinal{
+    color: #777777;
+    text-decoration: none;
+    position: absolute;
+    top: 0%;
+    left: 138%;
+    transform: translate(-138%, -0%);
+    width: 100px;
+}
+.aFinal{
+    text-decoration: none;
+    color: #ad9966;
+}
+.EnterEmail{
+    width: 262px;
+    height: 36px;
+    padding: 0px 20px;
+    background-color: #04091e;
+    color: #777777;
+    border-color: #777777;
+}
+.divEnterEmail{
+    width: 350px;
+    height: 40px;
+    position: absolute;
+    left: 100%;
+    transform: translateX(-100%);
+}
+.listaEforms{
+    width: 380px;
+    height: 194px;
+    position: absolute;
+    right: -40%;
+    transform: translateX(40%);
+}
+.botaoFormsFinal{
+    width: 40px;
+    height: 40px;
+    position: absolute;
+    right: 1.1%;
+    top: 0.1%;
+    background-color: #ad9966;
+    border-color: #ad9966;
+}
+.AppLogos1{
+    width: 570px;
+    height: 31px;
+    padding: 0px 15px;
+    position: absolute;
+    top:77%;
+    right: 0%;
+    transform: translate(-0%, -77%);
+
+
+    svg{
+        width: 30px;
+        height: 30px;
+        background-color: rgba(255, 255, 255, 0.1);
+        line-height: 22px;
+    }
+}
